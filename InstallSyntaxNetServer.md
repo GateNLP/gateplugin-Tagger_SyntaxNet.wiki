@@ -1,5 +1,9 @@
 # Installing the SyntaxNet Server
 
+NOTE: this may still be incomplete (especially the preconditions), please report any omissions you can find!
+
+NOTE: this currently only works with the English model, please give feedback if you have found how to run this with a different language!
+
 * install bazel version 0.2.2b (not 0.2.3!)
 * install Python package `protobuf` version 3.0.0b2
 * install Python packages `asciitree`, `numpy`
