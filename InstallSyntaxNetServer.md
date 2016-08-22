@@ -7,6 +7,8 @@ NOTE: this currently only works with the English model, please give feedback if 
 * install bazel version 0.2.2b (not 0.2.3!)
 * install Python package `protobuf` version 3.0.0b2
 * install Python packages `asciitree`, `numpy`
+* install gRPC 
+* install the following Linux (Ubuntu) packages: build-essential curl libfreetype6-dev libpng12-dev libzmq3-dev pkg-config python-dev software-properties-common swig zip zlib1g-dev (copied from https://tensorflow.github.io/serving/setup)
 
 The actual installation is then based on https://github.com/dsindex/syntaxnet.git, the following instructions are essentially identical to these instructions: https://github.com/dsindex/syntaxnet/blob/master/README_api.md
 
